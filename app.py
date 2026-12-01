@@ -838,7 +838,8 @@ def comparar():
                "pero no determina por sí sola el nivel de esfuerzo ni la seguridad.")
     st.markdown(vz.rejilla([tarjeta(r) for r in alternativas], columnas=min(3, len(alternativas))), unsafe_allow_html=True)
     st.caption("Compara las opciones que llegan al mismo lugar. El nivel resume el esfuerzo de la caminata; revisa también el acceso, el estado del sendero "
-               "y tu condición física.")
+               "y tu condición física. Las opciones se ordenan por las horas de referencia de la regla de contraste (límites de 1 y 3 h), "
+               "que no se muestran ni determinan el nivel: este se calcula con la distancia y la subida, en relación con las 20 rutas.")
     barras = [dict(r, etiqueta=r["nombre_ruta"]) for r in alternativas]
     b1, b2 = st.columns(2)
     b1.markdown(vz.barras_relativas(barras, "distancia_total_km", "Distancia total", "km", 1), unsafe_allow_html=True)
