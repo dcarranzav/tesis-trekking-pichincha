@@ -160,3 +160,9 @@ La clasificación principal de tres niveles se reproduce con:
 ## Siguiente hito
 
 Las 20 rutas y la clasificación reproducible en tres grupos están completadas como prototipo. El siguiente hito es contrastar el significado de Fácil, Moderada y Difícil con especialistas y probar la comprensión con usuarios. Siguen pendientes verificaciones de campo o del administrador para varios accesos; la interfaz no convierte el grupo físico relativo en recomendación de salida o garantía de seguridad.
+
+## Licencias
+
+- **Código propio** (`app.py`, `web/`, `06_scripts/`, `tests/` y cuadernos): licencia MIT (archivo `LICENSE`).
+- **Trazados derivados de OpenStreetMap** (GeoJSON, perfiles y tablas que los contienen): licencia ODbL 1.0, con atribución a los colaboradores de OpenStreetMap. Las bases de datos derivadas se conservan bajo la misma licencia.
+- **Elevación** (Copernicus DEM GLO-30) y otros datos o materiales de terceros: conservan sus licencias y avisos originales, que la página muestra en su pie.
